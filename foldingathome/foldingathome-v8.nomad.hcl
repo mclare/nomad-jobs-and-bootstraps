@@ -24,7 +24,7 @@ job "folding-v8" {
 
       env {
         FOLD_ALLOW_IP = "192.168.10.1/14"
-        ACCOUNT_TOKEN = "wSBj6wSBm8Y0gm8Yx33bTx33EiKriEiLQzyEAQz96a4"
+        ACCOUNT_TOKEN = "yFUUByFUYTV48YTWjQwhJjQwnZw7bnZwbOjGObOjR7c"
         MACHINE_NAME = "Cluster Folding@Home"
 
       }
